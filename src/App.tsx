@@ -11,7 +11,7 @@ function App() {
   return (
     <Router>
       <Routes>
-        <Route path="/" element={
+        <Route path="/sdsd" element={
           <Layout>
             <HomePage />
           </Layout>
